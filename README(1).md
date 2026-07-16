@@ -7,13 +7,8 @@
 ---
 
 ## 界面预览
-<img width="1242" height="1660" alt="75ce687b60c8885df3e3c064eced653a" src="https://github.com/user-attachments/assets/2b1ca701-1cae-47d7-91ae-e398e797c270" />
-<img width="1242" height="1660" alt="061ffc826626ad108a403e53c35c02f6" src="https://github.com/user-attachments/assets/24fa8e47-874a-4327-a47e-9b10bfc74663" />
-<img width="1242" height="1660" alt="dd67107a4c780a807042f55edce27c5a" src="https://github.com/user-attachments/assets/87451f00-82a3-4c52-b4f4-712b4d802c65" />
-<img width="1242" height="1660" alt="bfc408cff8e5d229060fdf0c95badd68" src="https://github.com/user-attachments/assets/c1dcea0c-082c-4ed9-94ef-9185456d260c" />
-<img width="1242" height="1660" alt="2ee88e371687b14dd9affff6ac5cd39a" src="https://github.com/user-attachments/assets/461d9701-7619-4d96-95e9-5f1d8840d0de" />
 
-
+![Uploading Frame 1 (7).png…]()
 
 ---
 
