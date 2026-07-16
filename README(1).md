@@ -8,7 +8,7 @@
 
 ## 界面预览
 
-![Uploading Frame 1 (7).png…]()
+<img width="4036" height="3613" alt="Frame 1 (7)" src="https://github.com/user-attachments/assets/3fbc6f90-a19f-4dd9-8be1-eedfe1d74505" />
 
 ---
 
